@@ -10,8 +10,7 @@
     "src"
   ],
   "scripts": {
-    "build": "ng build ngx-pixel-code",
-    "prepare": "npm run build"
+    "build": "ng-packagr -p ng-package.json"
   },
   "repository": {
     "type": "git",
@@ -26,10 +25,17 @@
   ],
   "author": "Dev-AlienX",
   "license": "MIT",
-  "dependencies": {
+  "peerDependencies": {
     "highlight.js": "^11.9.0"
   },
   "devDependencies": {
-    "@types/highlight.js": "^11.5.0"
+    "@angular/core": "^16.0.0",
+    "@angular/common": "^16.0.0",
+    "@angular/platform-browser": "^16.0.0",
+    "@angular/compiler": "^16.0.0",
+    "@angular-devkit/build-angular": "^16.0.0",
+    "ng-packagr": "^16.0.0",
+    "typescript": "^5.0.0",
+    "rxjs": "^7.8.0"
   }
 }
