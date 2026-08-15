@@ -1,6 +1,6 @@
 {
   "name": "ngx-pixel-code",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": false,
   "description": "A lightweight Angular component that wraps highlight.js for syntax highlighting.",
   "main": "dist/index.js",
@@ -25,7 +25,7 @@
   ],
   "author": "Dev-AlienX",
   "license": "MIT",
-  "peerDependencies": {
+  "dependencies": {
     "highlight.js": "^11.9.0"
   },
   "devDependencies": {
