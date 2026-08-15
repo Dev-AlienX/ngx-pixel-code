@@ -1,0 +1,35 @@
+{
+  "name": "ngx-pixel-code",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A lightweight Angular component that wraps highlight.js for syntax highlighting.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "ng build ngx-pixel-code",
+    "prepare": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dev-AlienX/ngx-pixel-code.git"
+  },
+  "homepage": "https://github.com/Dev-AlienX/ngx-pixel-code#readme",
+  "keywords": [
+    "angular",
+    "highlight.js",
+    "syntax-highlighting",
+    "component"
+  ],
+  "author": "Dev-AlienX",
+  "license": "MIT",
+  "dependencies": {
+    "highlight.js": "^11.9.0"
+  },
+  "devDependencies": {
+    "@types/highlight.js": "^11.5.0"
+  }
+}
